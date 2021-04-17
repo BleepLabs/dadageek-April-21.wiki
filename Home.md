@@ -11,14 +11,14 @@ Code basics
 "Homework" [Install Arduino](https://github.com/BleepLabs/dadageek-April-21/wiki/Arduino-software-first-steps)
     
 **2**  
-Using the Bleep Base hardware
+Using the Bleep Base hardware   
 Your first code   
    
 **3**  
-The Audio library
+The Audio library   
   
 **4**  
-Making music with arrays   
+Making music with arrays     
 More audio library functions     
     
 **5**  
