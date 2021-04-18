@@ -1,4 +1,4 @@
-## Using GitHub
+**Using GitHub**   
 All class info, code, and instructions will be posted in this GitHub repository.     
 The code examples for the class can be accessed by clicking `<> Code` in the top left.  
 Zoom recordings will be sent to you via email as this page is public.  
