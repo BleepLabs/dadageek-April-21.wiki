@@ -8,7 +8,8 @@ What is Arduino?
 Hardware basics  
 Arduino syntax and functions    
 Code basics  
-"Homework" [Install Arduino](https://github.com/BleepLabs/dadageek-April-21/wiki/Arduino-software-first-steps)
+"Homework" [Install Arduino](https://github.com/BleepLabs/dadageek-April-21/wiki/Arduino-software-first-steps)   
+[Class 1 code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_1) This link downloads all the code in the Class 1 folder as a zip. 
     
 **2**  
 Using the Bleep Base hardware   
