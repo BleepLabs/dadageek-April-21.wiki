@@ -2,7 +2,9 @@
 The Bleep Base V2   
    
 Based on the Teensy 4.1.  
-SGTL5000 audio i/o for easy compatibility with Teensy audio library.  
+SGTL5000 audio i/o for easy compatibility with Teensy audio library.   
+Line out and headphone out with indecently adjustable levels.   
+Line in and microphone in.   
 9V DC in. 2.1mm center negative connector. 250mA or greater.  
 MIDI i/o connected to pins 0 and 1, Serial 1.
 2x ws2812 addressable LEDs connected to pin 29 with output for more using the ws2812 serial library.  
