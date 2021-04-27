@@ -20,6 +20,7 @@ Audio
    
 **3**  
 The Audio library   
+Synth basics  
   
 **4**  
 Making music with arrays     
