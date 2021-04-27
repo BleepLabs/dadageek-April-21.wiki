@@ -13,6 +13,7 @@ Code basics
     
 **2**  
 Using the Bleep Base hardware - [Basic info](https://github.com/BleepLabs/dadageek-April-21/wiki/Bleep-Base-hardware-~-Basic-usage)  
+[Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_2)  
 [Class 2 starting code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Basic_Bleep_Base_examples)  
 LEDs - [WS2812 library](https://github.com/PaulStoffregen/WS2812Serial/archive/refs/heads/master.zip) required. Download it then in Arduino go to `Sketch > Include library > Add .ZIP library...`   
 Your first code   
