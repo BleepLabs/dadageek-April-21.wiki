@@ -69,6 +69,9 @@ Attack - time it takes to get to full volume (aka amplitude) after the envelope 
 Decay - amount of time it takes to drop to the sustain amplitude after the attack is finished.  
 Sustain - amplitude to stay at after the decay is done and while the note is still being pressed.  
 Release - amount of time it takes for the amplitude to drop to 0 after the note/trigger is released.   
+  
+![](https://raw.githubusercontent.com/BleepLabs/dadageek-April-21/main/extras/adsr-illustration.jpg)  
+
     
 ### Master section  
 These are all “outside” of the synth. They are effects that the final output is run through and don’t interact with any of the synths modules.  
