@@ -20,7 +20,7 @@ Your first code
 Audio
    
 **3**  
-The Audio library   
+The Audio library - [notes](https://github.com/BleepLabs/dadageek-April-21/wiki/The-Teensy-Audio-library)  
 Synth basics  
   
 **4**  
