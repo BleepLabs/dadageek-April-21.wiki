@@ -3,7 +3,7 @@ All class info, code, and instructions will be posted in this GitHub repository.
 The code examples for the class can be accessed by clicking `<> Code` in the top left.  
 Zoom recordings will be sent to you via email as this page is public.  
   
-**Class #1**  
+### Class #1  
 What is Arduino?     
 Hardware basics  
 Arduino syntax and functions    
@@ -11,7 +11,7 @@ Code basics
 "Homework" [Install Arduino](https://github.com/BleepLabs/dadageek-April-21/wiki/Arduino-software-first-steps)   
 [Class 1 code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_1) This link downloads all the code in the Class 1 folder as a zip. 
     
-**2**  
+### 2  
 Using the Bleep Base hardware - [Basic info](https://github.com/BleepLabs/dadageek-April-21/wiki/Bleep-Base-hardware-~-Basic-usage)  
 [Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_2)  
 [Class 2 starting code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Basic_Bleep_Base_examples)  
@@ -19,7 +19,7 @@ LEDs - [WS2812 library](https://github.com/PaulStoffregen/WS2812Serial/archive/r
 Your first code   
 Audio
    
-**3**  
+### 3   
 [Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_3) - Commented 
 The Audio library - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/The-Teensy-Audio-library)  
 Synth basics - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/Synthesis-basics)     
