@@ -20,7 +20,7 @@ Your first code
 Audio
    
 **3**  
-[Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_3) - Uncommented right now  
+[Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_3) - Commented 
 The Audio library - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/The-Teensy-Audio-library)  
 Synth basics - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/Synthesis-basics)   
   
