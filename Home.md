@@ -22,7 +22,8 @@ Audio
 **3**  
 [Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_3) - Commented 
 The Audio library - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/The-Teensy-Audio-library)  
-Synth basics - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/Synthesis-basics)   
+Synth basics - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/Synthesis-basics)     
+  
 Class prompts:  
 [This basic starting code]() has most of the copy paste things already. Use it to:
 1. "begin" the two waveform oscillators in the setup which whatever waveforms you want. Use two pots to control their volumes and frequencies independently.  
