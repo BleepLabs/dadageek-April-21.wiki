@@ -23,7 +23,12 @@ Audio
 [Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_3) - Commented 
 The Audio library - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/The-Teensy-Audio-library)  
 Synth basics - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/Synthesis-basics)   
-  
+Class prompts:  
+[This basic starting code]() has most of the copy paste things already. Use it to:
+1. "begin" the two waveform oscillators in the setup which whatever waveforms you want. Use two pots to control their volumes and frequencies independently.  
+1. Use the buttons to change both of their pitches. Don't worry about the envelope yet, just change the frequency based on what key was pressed.  
+1. Add a separate envelope to each oscillator which different attack, decay sustain and release levels.  
+    
 **4**  
 Making music with arrays     
 More audio library functions     
