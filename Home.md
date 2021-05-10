@@ -30,10 +30,11 @@ Class prompts:
 1. Use the buttons to change both of their pitches. Don't worry about the envelope yet, just change the frequency based on what key was pressed.  
 1. Add a separate envelope to each oscillator which different attack, decay sustain and release levels.  
     
-**4**  
+### 4  
 Making music with arrays     
 More audio library functions     
-    
+I've added a few guides to the pages bar on the right    
+      
 **5**  
 Sequencing  
 Making noise   
