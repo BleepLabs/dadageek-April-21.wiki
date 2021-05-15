@@ -31,9 +31,17 @@ Class prompts:
 1. Add a separate envelope to each oscillator which different attack, decay sustain and release levels.  
     
 ### 4  
+[Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_4) - Commented   
 Making music with arrays     
 More audio library functions     
 I've added a few guides to the pages bar on the right    
+  
+Prompts:  
+* Make a drum machine with separate arrays for each sound    
+* Use the filter to change the way the noise object sounds  
+* Play a melody along with the beat  
+* Select different sequences to play the drums or oscillators with button or pots  
+  
       
 **5**  
 Sequencing  
