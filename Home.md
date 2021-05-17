@@ -44,7 +44,7 @@ Prompts:
   
       
 **5**  
-Sequencing  
+Audio input    
 Making noise   
     
 **6**  
