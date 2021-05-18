@@ -43,10 +43,19 @@ Prompts:
 * Select different sequences to play the drums or oscillators with button or pots  
   
       
-**5**  
+### 5   
+[Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_5) - Commented    
 Audio input    
 Making noise   
-    
+  
+Prompts:  
+* Experiment with delays in series and parallel  
+* Try different types of feedback. Maybe the output of one delay goes into the feedback mixer of the other. Try different filters   
+* The freeverb effect is the best reverb to use. Try it out and see how feedback works with it  
+* For all of these, try to add wet / dry mixing   
+* For sequencing, Make your own melodic and/or percussive sequence using a multidimensional array as seen in drum machine 2  
+* Have a different effect for each sound in a melodic / percussive sequencer  
+     
 **6**  
 Changing sound. Effects and modulation    
 Using sensors     
