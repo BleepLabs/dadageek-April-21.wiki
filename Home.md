@@ -67,5 +67,5 @@ Sampling, MIDI, more effects
 **8**  
 Putting it all together  
   
-**Online Exhibition - TBA**  
+**Online Exhibition - Friday, June 4th**  
 
