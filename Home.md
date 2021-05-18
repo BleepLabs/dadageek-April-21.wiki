@@ -50,6 +50,7 @@ Making noise
   
 Prompts:  
 * Experiment with delays in series and parallel  
+* Try rearranging the order of any effects in series  
 * Try different types of feedback. Maybe the output of one delay goes into the feedback mixer of the other. Try different filters   
 * The freeverb effect is the best reverb to use. Try it out and see how feedback works with it  
 * For all of these, try to add wet / dry mixing   
