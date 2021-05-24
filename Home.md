@@ -57,7 +57,8 @@ Prompts:
 * For sequencing, Make your own melodic and/or percussive sequence using a multidimensional array as seen in drum machine 2  
 * Have a different effect for each sound in a melodic / percussive sequencer  
      
-**6**  
+### 6  
+[Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_6)   
 Changing sound. Effects and modulation    
 Using sensors     
     
