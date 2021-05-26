@@ -58,7 +58,7 @@ Prompts:
 * Have a different effect for each sound in a melodic / percussive sequencer  
      
 ### 6  
-[Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_6)   
+[Code from class](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_6) - Commented    
 Changing sound. Effects and modulation    
 Using sensors     
     
