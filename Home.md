@@ -62,11 +62,12 @@ Prompts:
 Changing sound. Effects and modulation    
 Using sensors     
     
-**7**  
-Sampling, MIDI, more effects   
+### 7  
+[Sampling](https://github.com/BleepLabs/dadageek-April-21/wiki/Memory-and-sampling)    
+[MIDI](https://github.com/BleepLabs/dadageek-April-21/blob/main/Basic_Bleep_Base_examples/Bleep_base_-_MIDI/Bleep_base_-_MIDI.ino)    
      
 **8**  
 Putting it all together  
   
-**Online Exhibition - Friday, June 4th**  
+**[Online Exhibition](https://www.youtube.com/watch?v=kbOBYQmsb1k) - Friday, June 4th**  
 
