@@ -65,7 +65,7 @@ Using sensors
 ### 7  
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/dadageek-April-21/tree/main/Class_code/Class_7)   
 [New GUI tool with my objects!](https://bleeplabs.github.io/AudioGUI-Bleep/?info=AudioEffectEnvelopeAdjustable)    
-[Sampling](https://github.com/BleepLabs/dadageek-April-21/wiki/Memory-and-sampling)    
+[Memory and sampling](https://github.com/BleepLabs/dadageek-April-21/wiki/Memory-and-sampling)    
 [MIDI](https://github.com/BleepLabs/dadageek-April-21/blob/main/Basic_Bleep_Base_examples/Bleep_base_-_MIDI/Bleep_base_-_MIDI.ino)    
      
 **8**  
