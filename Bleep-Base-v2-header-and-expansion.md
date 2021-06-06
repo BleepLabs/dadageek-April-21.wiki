@@ -12,3 +12,5 @@ The Pins with dots by them are in use and should be left alone.
 The pins on the Teensy 4.1 itself can be used to add ethernet or USB hosting. Info [here](https://www.pjrc.com/store/teensy41.html).   
 The line out and line in have pins that can be used for [DC coupled signals](https://github.com/BleepLabs/dadageek-April-21/wiki/Line-level-vs-modular-signals-and-DC-coupling).  
 The microphone header is pre-biases so it will work with pretty much any type of mic, piezo, or small speaker.  
+  
+Full schematics and PCBs files are [here](https://github.com/BleepLabs/Bleep-Base-v2)  
