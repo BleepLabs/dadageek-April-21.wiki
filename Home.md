@@ -71,10 +71,12 @@ Using sensors
 ### 8  
 Putting it all together   
 Several more notes have been added on the right  
+    
+    
   
-  
+***
 
-  
+    
   
   
 **[Online Exhibition](https://www.youtube.com/watch?v=kbOBYQmsb1k) - Friday, June 4th**  
