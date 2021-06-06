@@ -70,6 +70,9 @@ Using sensors
      
 ### 8  
 Putting it all together   
+Several more notes have been added on the right  
+  
+  
 
   
   
