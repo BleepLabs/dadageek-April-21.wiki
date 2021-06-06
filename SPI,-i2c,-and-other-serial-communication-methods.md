@@ -28,7 +28,7 @@ All the info on using it is [here for DIN](https://www.pjrc.com/teensy/td_libs_M
    
 ### MUX  
 Multiplexors are used to read the pots and buttons on the Bleep Base V1.  
-It's a little advanced but you can add more muxes using the D2 D3 D4 pins on the headers with [this guide](https://github.com/BleepLabs/Dadageek-August20/wiki/Multiplexers-and-shift-registers).   
+It's a little advanced but you can add more muxes using the available pins on the Bleep Base header headers with [this guide](https://github.com/BleepLabs/Dadageek-August20/wiki/Multiplexers-and-shift-registers).   
   
 ### I2S
 Used for communication with audio codecs. It's what's taking up most of the pins of the Teensy when using the audio adapter.  It's much more complex than the other but luckily it's all been taken care of for us!  
