@@ -1,0 +1,12 @@
+The Bleep Base that went along with this session has lots of room for expandability.   
+  
+![](https://raw.githubusercontent.com/BleepLabs/dadageek-April-21/main/extras/bbv2-header.jpg)  
+The sockets on the sides of the Teensy 4.1 allow you to connects jumper wires like [these](https://www.adafruit.com/product/758) to external components or breadboards.  
+  
+![](https://raw.githubusercontent.com/BleepLabs/dadageek-April-21/main/extras/teensy41pinout.png)   
+  
+Pins that start with `A` can do `analogRead()`. 
+You can so SPI, i2c, and UART communication with some other pins using [this guide](https://github.com/BleepLabs/dadageek-April-21/wiki/SPI,-i2c,-and-other-serial-communication-methods) and the pinout above.   
+**DO NOT** connect 5V to any other socket. Anything over 3.3V will damaged the Teensy.  
+The Pins with dots by them are in use and should be left alone.  
+The pins on the Teensy 4.1 itself can be used to add ethernet or USB hosting. Info [here](https://www.pjrc.com/store/teensy41.html). 
