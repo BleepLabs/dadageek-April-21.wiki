@@ -54,7 +54,7 @@ Now in the main .ino you just need to have `#include "samples.h"` somewhere in t
        
 ### SD card   
 Cards can hold gobs of data but are much slower than serial flash chips. 
-If you want to play back samples without changing the speed you can use the [https://www.pjrc.com/teensy/gui/?info=AudioPlaySdWav](playSdWav object.  On the 4.1 you can play at least 4 mono samples back at once if the card is good and not too fragmented.  
+If you want to play back samples without changing the speed you can use the [https://www.pjrc.com/teensy/gui/?info=AudioPlaySdWav](playSdWav) object.  On the 4.1 you can play at least 4 mono samples back at once if the card is good and not too fragmented.  
        
 _What about the "play mem" and play SD examples in the audio library?_   
 These work but you can't change the speed, just play them back.    
