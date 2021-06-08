@@ -14,7 +14,7 @@ Forrest Mims [Engineer’s Notebook](https://www.alibris.com/Forrest-Mims-Engine
 [Circuit Simulator](https://lushprojects.com/circuitjs/circuitjs.html?ctz=CQAgjCAMB0l5YCsA2ATIq0CcAWAHAOwEDMiexypeiqyIBGjkAUAIYjp3EUimq888IDJHDx44aMjAEsxHKQqRU8ypOmy0OLDqwMCyIWHEt2OfLxrDzl-kJFiTHaHjA5KWGsUjycCfsTQ3NyIkGioPlioePzG4swA7rYCXHg4KVCJvGkZ5kLcdCxJebyGICV+okXW6Xw15XCZAE7lFpX17aJx8MwtFY0VyOldJswA5q1C7ukVeFW9HCjJnOVgheU6cOOLdDhrO+XE-NUrR6IrqATHWacRHKi1dywtqA+8d26PVY49SZ-vXRsBUyfyBPH+dWe4CBVgeokhGywWyScOWS0hNzeZ3uMwsUNeuKEBI2620SJYE2JNCJb0QNhYADMOFdhGB+FS2VBJCJYKgbizEJy6elBdcksLWfwJZ1mABjA6XAKwlldACmAFohOqwNAwFhkARIILkLgzohEFk6orksDqiUKFMLN5hgt7ZBCQcRvEAEqTA7aOgrb5+YRcqrQC2+iHgzm28piDi8MMR5gAeWytR4xByxPmqDAEAldWQkHyVi6IDmjTAzAA9hwsCAhly-Fh7JhxHpkCh0Fz2Y3iCBZbWAHYAFyatYANnXeBAhKJW0Zw52DD2MBAa-XvJWW5A26GYKvu2gMLFmEA) by Paul Falstad. I use this fantastic web tool to simulate simple analog things all the time.  
   
 Craig Anderton has written a few classics and is active today.   
-[Electronic Projects for Musicians](https://msu.edu/~dougl126/Electronic%20Projects%20for%20Musicians.pdf) 40 years old but still has great info (full pdf)  
+[Electronic Projects for Musicians](https://drive.google.com/file/d/1PwcrErZvnrO-8Lz7vgCIx-ePXUs_urN9/view?usp=sharing) 40 years old but still has great info (full pdf)  
 [DIY projects for guitarists](https://www.abebooks.com/9780879303594/Guitar-Player-Presents-Do-It-Yourself-Projects-087930359X/plp)   
   
 [Hackaday’s “Books you should read: Basic electronics”](http://hackaday.com/2016/08/19/books-you-should-read-basic-electronics/)  
